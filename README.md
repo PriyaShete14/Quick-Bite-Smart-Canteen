@@ -43,10 +43,10 @@ The system provides a convenient interface for users to place food orders and al
 ![Admin Sign In](adminsignin.png)
 
 ### 4. Admin Dashboard – Page 1
-![Admin Page 1](adminpage(1).png)
+![Admin Page 1](adminpage1.png)
 
 ### 5. Admin Dashboard – Page 2
-![Admin Page 2](adminpage(2).png)
+![Admin Page 2](adminpage2.png)
 
 ### 6. Order Management
 ![Orders Page](orderspage.png)
